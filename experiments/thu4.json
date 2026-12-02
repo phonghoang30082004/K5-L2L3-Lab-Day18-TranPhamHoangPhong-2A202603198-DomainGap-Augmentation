@@ -1,0 +1,10 @@
+{
+  "note": "Tu thu3, them mosaic/mixup/scale va tang imgsz=640, iterations=800, freeze=0 de model hoc sau vat nho tren anh that.",
+  "real": 3,
+  "synth": {"count": 100, "night": 0, "rain": 0, "fog": 0},
+  "augment": {"fliplr": 0.5, "hsv_v": 0.4, "scale": 0.5, "mosaic": 1.0, "mixup": 0.1},
+  "offline": {"copies": 1, "apply_to": "synth", "style": "fda", "paste_person": 3},
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 0
+}

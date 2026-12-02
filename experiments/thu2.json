@@ -1,0 +1,10 @@
+{
+  "note": "Giu cau hinh thu1, chi loc bo anh synth dem/mua/suong va giam con 100 anh vi test that la ban ngay.",
+  "real": 3,
+  "synth": {"count": 100, "night": 0, "rain": 0, "fog": 0},
+  "augment": {"fliplr": 0.5, "hsv_v": 0.4},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

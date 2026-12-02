@@ -1,0 +1,84 @@
+{
+  "name": "thu2",
+  "seed": 0,
+  "config": {
+    "note": "Giu cau hinh thu1, chi loc bo anh synth dem/mua/suong va giam con 100 anh vi test that la ban ngay.",
+    "real": 3,
+    "synth": {
+      "count": 100,
+      "night": 0,
+      "rain": 0,
+      "fog": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_v": 0.4
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 88,
+  "labels": "64082859da21",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 27,
+        "tp": 12,
+        "fp": 10,
+        "ap50": 41.5,
+        "recall": 44.4,
+        "precision": 54.5
+      },
+      "car": {
+        "support": 104,
+        "tp": 65,
+        "fp": 12,
+        "ap50": 71.0,
+        "recall": 62.5,
+        "precision": 84.4
+      },
+      "all": {
+        "support": 131,
+        "tp": 77,
+        "fp": 22,
+        "ap50": 56.2,
+        "recall": 58.8,
+        "precision": 77.8
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 95.5,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 95.8,
+        "precision": 97.9
+      }
+    }
+  }
+}

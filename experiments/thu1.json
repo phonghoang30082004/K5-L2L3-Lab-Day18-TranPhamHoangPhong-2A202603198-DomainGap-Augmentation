@@ -1,0 +1,10 @@
+{
+  "note": "Sửa câu này: bạn thử gì và vì sao nghĩ sẽ giúp.",
+  "real": 3,
+  "synth": {"count": 200},
+  "augment": {"fliplr": 0.5, "hsv_v": 0.4},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

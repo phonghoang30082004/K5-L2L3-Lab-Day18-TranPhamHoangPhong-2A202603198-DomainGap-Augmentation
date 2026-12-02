@@ -1,0 +1,10 @@
+{
+  "note": "Tu thu2, them offline augmentation nang cao (style FDA cho synth va paste_person) de giam lech mau va tang so nguoi nho.",
+  "real": 3,
+  "synth": {"count": 100, "night": 0, "rain": 0, "fog": 0},
+  "augment": {"fliplr": 0.5, "hsv_v": 0.4},
+  "offline": {"copies": 1, "apply_to": "synth", "style": "fda", "paste_person": 3},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
